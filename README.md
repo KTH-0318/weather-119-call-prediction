@@ -6,7 +6,7 @@ TimeSeriesSplit 5분할 교차검증을 적용했습니다. 2024년은 자기회
 
 2025 날씨 빅데이터 콘테스트 출품 · 4인 팀(조장) · 데이터 전처리 · 파생변수 설계 · 앙상블 모델링 · 최종 예측 담당
 
- **프로젝트 상세 → [Notion 포트폴리오](https://zany-meeting-aba.notion.site/39083f9aaedb80558fb0dd766170f14f)**
+ **프로젝트 상세 → [Notion 포트폴리오](https://zany-meeting-aba.notion.site/87683f9aaedb83a99d71810b3d57d6ed)**
 
 **발표 자료 · 보고서 → [Google Drive](https://drive.google.com/drive/folders/1V-xof9kgxZZG_J8-XrSHNTcOBENae9Bi)**
 
